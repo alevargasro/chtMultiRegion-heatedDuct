@@ -1,0 +1,20 @@
+# ==============================================================================
+# CONFIGURACIÓN DE EXTRAPOLACIÓN DE RICHARDSON
+# ==============================================================================
+
+# 1. Campos a analizar (Separados por comas)
+CAMPOS = U
+
+# 2. Dimensión de la simulación (1 para 1D, 2 para 2D, 3 para 3D)
+DIMENSION = 3
+
+# 3. Tamaño total del dominio (Longitud total para 1D, Área total para 2D, Volumen total para 3D)
+TAMANO_DOMINIO = 0.0008
+
+# 4. Listado de Casos y Archivos de Celdas
+# Formato: nombre_carpeta_caso | ruta_archivo_celdas | nombres_probes
+[CASOS]
+Sensores en $y=0$| ./cells.txt | ./postProcessing/probesX01
+Sensores en $y=-0.019$| ./cells.txt | ./postProcessing/probesX02
+
+
